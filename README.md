@@ -1,207 +1,332 @@
+
 # Enterprise Resource Allocation & Skill Management System (ERASM)
 
-![Java](https://img.shields.io/badge/Java-21-orange)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.x-brightgreen)
-![MySQL](https://img.shields.io/badge/MySQL-8.0-blue)
-![JWT](https://img.shields.io/badge/Security-JWT-red)
-![License](https://img.shields.io/badge/License-Academic-lightgrey)
+The **Enterprise Resource Allocation & Skill Management System (ERASM)** is a modern enterprise backend application developed using **Spring Boot** and **MySQL** to streamline employee skill management, project allocation, resource planning, and authentication within an organization.
+
+The application follows enterprise software development principles and modern Spring Boot architecture, utilizing **Spring Security**, **JWT Authentication**, **Spring Data JPA**, **Hibernate**, **REST APIs**, **SLF4J Logging**, **JUnit 5**, **Mockito**, and **Postman** for testing. The platform enables administrators and delivery managers to efficiently manage employees, projects, skills, certifications, allocations, and resource requests while maintaining audit logs for system activities.
 
 ---
 
-## 📖 Project Overview
+# Technology Stack
 
-The **Enterprise Resource Allocation & Skill Management System (ERASM)** is a Spring Boot based web application developed to automate employee resource planning within an organization.
-
-The system enables administrators and managers to manage employees, projects, skills, certifications, and resource allocation while ensuring secure authentication using JWT-based authorization.
-
----
-
-# ✨ Features
-
-### 🔐 Authentication & Security
-- User Registration
-- User Login
-- JWT Token Authentication
-- Role-Based Authorization
-- Password Change
-- Logout
-
-### 👨‍💼 Employee Management
-- Add Employee
-- Update Employee
-- Delete Employee
-- View Employee Details
-
-### 📁 Project Management
-- Create Project
-- Update Project
-- Delete Project
-- View Project Details
-
-### 🧠 Skill Management
-- Add Skills
-- Update Skills
-- Delete Skills
-- Employee Skill Mapping
-
-### 🏆 Certification Management
-- Add Certifications
-- Update Certifications
-- Delete Certifications
-
-### 📊 Resource Allocation
-- Allocate Employees to Projects
-- Reallocate Employees
-- Release Employees
-- Allocation Percentage Validation
-- Prevent Duplicate Allocation
-
-### 📑 Resource Request Management
-- Create Resource Requests
-- Submit Requests
-- Approve Requests
-- Reject Requests
-- Allocate Requests
-- Complete Requests
-
-### 📝 Audit Logging
-- Automatic Activity Logging
-- User Action Tracking
-- Timestamp Recording
-
-### ✅ Testing
-- REST API Testing using Postman
-- JUnit & Mockito Unit Testing
+* Java 21
+* Spring Boot 4.x
+* Spring Security
+* JWT Authentication (JJWT)
+* Spring Data JPA
+* Hibernate ORM
+* MySQL 8.0
+* Maven
+* Eclipse IDE
+* Postman
+* JUnit 5
+* Mockito
+* SLF4J Logging
 
 ---
 
-# 🛠️ Technology Stack
+# Features
 
-| Technology | Version |
-|------------|---------|
-| Java | 21 |
-| Spring Boot | 4.x |
-| Spring Security | Latest |
-| Spring Data JPA | Latest |
-| Hibernate | Latest |
-| MySQL | 8.0 |
-| JWT | JJWT |
-| Maven | Latest |
-| Eclipse IDE | 2026-06 |
-| Postman | API Testing |
+## Authentication
+
+* User Registration
+* User Login
+* JWT Authentication
+* Role-Based Authorization
+* Logout
+* Password Encryption
 
 ---
 
-# 📂 Repository Structure
+## Employee Management
+
+* Add Employee
+* Update Employee
+* Delete Employee
+* View Employee Details
+* Employee Search
+
+---
+
+## Project Management
+
+* Create Project
+* Update Project
+* Delete Project
+* View Project Details
+* Project Status Management
+
+---
+
+## Skill Management
+
+* Create Skill
+* Update Skill
+* Delete Skill
+* View Available Skills
+* Skill Categorization
+
+---
+
+## Employee Skill Management
+
+* Assign Skills to Employees
+* Update Employee Skills
+* Remove Employee Skills
+* Track Experience
+* Certification Status
+
+---
+
+## Certification Management
+
+* Add Certification
+* Update Certification
+* Delete Certification
+* View Employee Certifications
+
+---
+
+## Employee Allocation
+
+* Allocate Employee to Project
+* Update Allocation
+* Release Employee
+* Reallocate Employee
+* Allocation Percentage Validation
+* Duplicate Allocation Prevention
+
+---
+
+## Resource Request Management
+
+* Create Resource Request
+* Submit Request
+* Approve Request
+* Reject Request
+* Allocate Request
+* Complete Request
+
+---
+
+## Audit Logging
+
+* Track User Activities
+* Store System Logs
+* Record CRUD Operations
+* Timestamped Audit Entries
+
+---
+
+# Project Structure
 
 ```text
-ERASM
+src/
+├── main/
+│   ├── java/
+│   │   ├── config/
+│   │   ├── controller/
+│   │   ├── dto/
+│   │   ├── entity/
+│   │   ├── enums/
+│   │   ├── exception/
+│   │   ├── repository/
+│   │   ├── security/
+│   │   ├── service/
+│   │   │   └── impl/
+│   │   ├── util/
+│   │   └── ErasmApplication.java
+│   │
+│   └── resources/
+│       ├── application.properties
+│       └── static/
 │
-├── src/
-│
-├── reports/
-│   ├── Performance_Report.pdf
-│   └── Testing_Report.pdf
-│
-├── sql/
-│   ├── erasm_db.sql
-│   └── queries.sql
-│
-├── postman/
-│   └── ERASM_API_Collection.json
-│
-├── pom.xml
-├── README.md
-└── HELP.md
+└── test/
+    └── java/
 ```
 
 ---
 
-# 🗄️ Database Modules
+# Database Modules
 
-- Users
-- Roles
-- Employees
-- Projects
-- Skills
-- Employee Skills
-- Certifications
-- Employee Allocation
-- Resource Requests
-- Audit Logs
+The application consists of the following database modules:
+
+* Users
+* Roles
+* Employees
+* Projects
+* Skills
+* Employee Skills
+* Certifications
+* Employee Allocations
+* Resource Requests
+* Audit Logs
 
 ---
 
-# 🔑 API Modules
+# REST API Modules
 
 ## Authentication APIs
 
-- Register
-- Login
-- Logout
-- Change Password
+* Register User
+* Login User
+* Logout User
+
+---
 
 ## Employee APIs
 
-- Create Employee
-- Get Employee
-- Update Employee
-- Delete Employee
+* Get All Employees
+* Get Employee By ID
+* Add Employee
+* Update Employee
+* Delete Employee
+
+---
 
 ## Project APIs
 
-- Create Project
-- Get Project
-- Update Project
-- Delete Project
+* Get All Projects
+* Get Project By ID
+* Create Project
+* Update Project
+* Delete Project
+
+---
+
+## Skill APIs
+
+* Add Skill
+* Update Skill
+* Delete Skill
+* View Skills
+
+---
 
 ## Allocation APIs
 
-- Allocate Employee
-- Reallocate Employee
-- Release Employee
-- Delete Allocation
+* Allocate Employee
+* Update Allocation
+* Release Employee
+* Reallocate Employee
+* Delete Allocation
 
 ---
 
-# 🧪 Testing
+## Resource Request APIs
 
-The project includes:
-
-- Unit Testing using JUnit 5
-- Mockito-based Service Testing
-- Postman API Testing
-- Exception Handling Testing
+* Create Request
+* Submit Request
+* Approve Request
+* Reject Request
+* Complete Request
 
 ---
 
-# 🚀 How to Run the Project
+# Security
 
-## 1. Clone Repository
+The application implements enterprise-level security using **Spring Security**.
+
+Implemented features include:
+
+* JWT Authentication
+* Password Encryption
+* Role-Based Authorization
+* Protected REST Endpoints
+* Authentication Filter
+* Custom User Details Service
+
+---
+
+# Exception Handling
+
+Implemented exception handling includes:
+
+* Global Exception Handler
+* Runtime Exception Handling
+* Validation Exception Handling
+* Project Not Found Exception
+* Standard API Error Response
+
+---
+
+# Logging
+
+Application logging is implemented using **SLF4J Logger**.
+
+Logged operations include:
+
+* Employee Operations
+* Project Operations
+* Skill Operations
+* Certification Operations
+* Allocation Operations
+* Resource Request Operations
+* Audit Log Entries
+
+---
+
+# Testing
+
+Testing is implemented using:
+
+* JUnit 5
+* Mockito
+* Postman
+
+Covered service modules include:
+
+* UserService
+* EmployeeService
+* ProjectService
+* SkillService
+* CertificationService
+* EmployeeSkillService
+* EmployeeProjectService
+* ResourceRequestService
+* AuditLogService
+
+---
+
+# Prerequisites
+
+Before running the project, ensure the following software is installed:
+
+* Java 21 or later
+* Maven
+* MySQL 8.0
+* Eclipse IDE (or any Java IDE)
+* Postman
+
+---
+
+# Installation
+
+### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/ERASM.git
+git clone https://github.com/<your-username>/ERASM.git
 ```
 
 ---
 
-## 2. Open Project
+### Navigate to the project directory
 
-Import as an **Existing Maven Project** in Eclipse.
+```bash
+cd ERASM
+```
 
 ---
 
-## 3. Configure Database
+### Configure the database
 
-Create a MySQL database.
-
-Example:
+Create a MySQL database:
 
 ```sql
 CREATE DATABASE erasm_db;
 ```
 
-Run:
+Execute:
 
 ```
 sql/erasm_db.sql
@@ -209,56 +334,83 @@ sql/erasm_db.sql
 
 ---
 
-## 4. Configure application.properties
+### Update application.properties
 
-Update:
+Configure:
 
-```properties
-spring.datasource.url=
-spring.datasource.username=
-spring.datasource.password=
+* Database URL
+* Username
+* Password
+* JWT Secret Key
+
+---
+
+### Install Maven Dependencies
+
+```bash
+mvn clean install
 ```
 
 ---
 
-## 5. Run the Project
+### Run the Application
 
-Run
+```bash
+mvn spring-boot:run
+```
+
+or run:
 
 ```
 ErasmApplication.java
 ```
 
+from Eclipse.
+
 ---
 
-## 6. Test APIs
+# API Testing
 
-Import
+Import the provided Postman Collection:
 
 ```
 postman/ERASM_API_Collection.json
 ```
 
-into Postman.
+Test all available REST endpoints using the configured JWT authentication.
 
 ---
 
-# 📈 Project Highlights
+# Project Deliverables
 
-- JWT Authentication
-- Role-Based Access Control
-- RESTful APIs
-- Exception Handling
-- Logging using SLF4J
-- Audit Trail
-- Maven Build
-- JUnit & Mockito Testing
-- Postman Collection
-- SQL Scripts Included
+* Spring Boot Source Code
+* GitHub Repository
+* SQL Database Scripts
+* SQL Query Scripts
+* Postman API Collection
+* Performance Testing Report
+* API Testing Report
+* Project Documentation
+* Unit Testing (JUnit & Mockito)
 
 ---
 
-# 👨‍💻 Author
+# Future Enhancements
+
+* Frontend Integration (React / Angular)
+* Email Notifications
+* Employee Dashboard
+* Project Analytics
+* AI-Based Resource Recommendation
+* Real-Time Notifications
+* Docker Deployment
+* CI/CD Pipeline Integration
+* Cloud Deployment (AWS / Azure)
+* Swagger API Documentation
+
+---
+
+# Author
 
 **Raksha Krishna**
 
@@ -268,6 +420,9 @@ Vidyavardhaka College of Engineering
 
 ---
 
-# 📄 Academic Purpose
+# License
 
-This repository has been developed as part of an academic project for learning Enterprise Java, Spring Boot, REST APIs, JWT Authentication, Database Management, and Software Engineering best practices.
+This project has been developed for **academic, educational, and demonstration purposes** as part of an Enterprise Application Development project.
+
+---
+
