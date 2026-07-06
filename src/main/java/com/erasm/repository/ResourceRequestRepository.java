@@ -1,0 +1,16 @@
+package com.erasm.repository;
+
+import java.util.List;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.erasm.entity.ResourceRequest;
+
+public interface ResourceRequestRepository
+extends JpaRepository<ResourceRequest, Long>{
+
+    long countByRequestStatus(String requestStatus);
+
+    List<ResourceRequest> findByRequestStatus(String requestStatus);
+
+}
